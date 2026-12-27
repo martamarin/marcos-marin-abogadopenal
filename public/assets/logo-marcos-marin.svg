@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Monograma Marcos Marín">
+  <rect width="120" height="120" fill="none"/>
+  <path d="M13 100V18h13l34 42 34-42h13v82H94V42L60 83 26 42v58z" fill="#153d2d"/>
+  <path d="M35 100V43h8l17 22 17-22h8v57H73V65L60 82 47 65v35z" fill="#f7f6f1"/>
+  <path d="M35 100V43h8l17 22 17-22h8v57" fill="none" stroke="#153d2d" stroke-width="2"/>
+</svg>
